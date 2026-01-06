@@ -1,1 +1,139 @@
-/* Add styles here */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #4A235A; /* Midnight Orchid */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.background-icons {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+    opacity: 0.1;
+    color: #BDB5D0; /* Dusky Lilac */
+}
+
+.background-icons i {
+    font-size: 2rem;
+    margin: 20px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.quiz-container {
+    background-color: #BDB5D0; /* Dusky Lilac */
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.23);
+    padding: 20px;
+    width: 400px;
+    max-width: 90%;
+    z-index: 1; /* Ensure quiz container is above icons */
+}
+
+.hidden {
+    display: none;
+}
+
+#start-screen, #result-screen {
+    text-align: center;
+}
+
+#start-screen h1, #result-screen h1 {
+    font-weight: 600;
+}
+
+#question-container {
+    margin-bottom: 20px;
+}
+
+#options-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.option {
+    background-color: #DCD9E8; /* Iris Mist */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.option.selected, .option:hover {
+    background-color: #A59DAE; /* A slightly darker lilac */
+}
+
+.option.correct {
+    background-color: #a8e6cf; /* A soft green */
+}
+
+.option.incorrect {
+    background-color: #ffb3b3; /* A soft red */
+}
+
+
+#next-button, #start-button {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+
+#next-button {
+    background-color: #8E7CC3; /* A medium purple */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+#next-button:hover {
+    background-color: #7A6AA6; /* A slightly darker medium purple */
+}
+
+#start-button {
+    background-color: #DCD9E8; /* Iris Mist */
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+#start-button:hover {
+    background-color: #C9C4D4; /* A slightly darker Iris Mist */
+}
